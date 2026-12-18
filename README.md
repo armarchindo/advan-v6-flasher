@@ -1,4 +1,4 @@
-# 🛠️ Advan V6 atau ZLT S50 Toolsuite (Flasher & AIO Utility)
+# 🛠️ Advan V6 atau ZLT S50 Toolsuite (Flasher & AIO Utility) — v1.4
 
 ![Project Banner](assets/banner.png)
 
@@ -10,8 +10,17 @@
 ### 📌 Navigasi Cepat (Pilih Tool yang Anda Butuhkan)
 Repositori ini menyediakan **2 TOOL UTAMA** dengan fungsi yang berbeda. Klik tautan di bawah ini untuk langsung menuju panduan masing-masing:
 
-* [🚀 **1. Advan V6 Flasher** (Pasang Firmware IMBA MOD)](#advan-v6-flasher) — Untuk instalasi fitur-fitur canggih (Bandwidth Limiter, Fix TTL, IMEI, Telegram Bot, dll).
-* [🛠️ **2. Advan V6 AIO Utility** (Rescue & Advanced Toolkit)](#advan-v6-utility) — Untuk troubleshooting, aktivasi SSH/Telnet/ADB, Superadmin WebUI, dan perbaikan tanpa perlu flash ulang!
+* [🚀 **1. Advan V6 Flasher v1.4** (Pasang Firmware IMBA MOD)](#advan-v6-flasher) — Untuk instalasi fitur-fitur canggih (4G+ CA Monitor, Smart Auto-Reconnect + IP Hunter, Bandwidth Limiter, Fix TTL, IMEI, dll).
+* [🛠️ **2. Advan V6 AIO Utility v1.4** (Rescue & Advanced Toolkit)](#advan-v6-utility) — Untuk troubleshooting, aktivasi SSH/Telnet/ADB, Superadmin WebUI, dan perbaikan tanpa perlu flash ulang!
+
+---
+
+## 🆕 Apa yang Baru di v1.4
+* 📶 **Real-time 4G+ Carrier Aggregation (2CA / SCC Monitor)**: Menampilkan indikator `4G+` di status bar serta kombinasi band (`B<PCC> + B<SCC>`), total bandwidth (MHz), **SCC EARFCN**, **SCC PCI**, dan **SCC RSRP** di halaman SysInfo.
+* 🎯 **IP Hunter Terintegrasi ke Smart Watchdog**: Pencari awalan IP / subnet otomatis langsung dari halaman Auto Reconnect lengkap dengan riwayat log rotasi IP — bisa ditautkan agar saat RTO / rotasi IP 2 jam, modem otomatis berburu IP sesuai target.
+* 💾 **Indikator RAM Real-Time**: Pemantauan penggunaan RAM (%) secara real-time di header WebUI (dengan indikator warna batas aman hingga kritis `>= 90%`) mendampingi suhu dan CPU Load.
+* 🔧 **Perbaikan UPnP & Multi-Bahasa**: Perbaikan pembacaan status halaman UPnP (`Firewall > UPnP`) serta perapian kamus bahasa Indonesia & Inggris di WebUI.
+* 🛠️ **Pembaruan Toolkit v1.4**: `advanv6_flasher` v1.4 dan `advanv6_utility` v1.4.
 
 ---
 
@@ -34,16 +43,18 @@ Sebelum menjalankan tool apa pun, pastikan Anda telah memenuhi ketentuan berikut
 <a id="advan-v6-flasher"></a>
 ## 🚀 1. Advan V6 Flasher (Installer Firmware MOD)
 
-Tool otomatis untuk memasang **IMBA MOD Firmware** ke modem Advan V6 / ZLT S50 via jalur Over-The-Air (OTA) lokal tanpa perlu bongkar casing atau solder kabel serial.
+Tool otomatis untuk memasang **IMBA MOD Firmware v1.4** ke modem Advan V6 / ZLT S50 via jalur Over-The-Air (OTA) lokal tanpa perlu bongkar casing atau solder kabel serial.
 
-### ✨ Fitur Unggulan IMBA MOD:
-* 🚀 **Bandwidth Limiter / QoS**: Batasi kecepatan download/upload per perangkat (IP / MAC address).
+### ✨ Fitur Unggulan IMBA MOD v1.4:
+* 📶 **4G+ Carrier Aggregation (2CA) & SCC Monitor**: Pantau agregasi frekuensi sekunder (SCC) dan total bandwidth secara real-time.
+* 🎯 **Smart Auto-Reconnect & IP Hunter**: Watchdog rotasi IP (fix kasus macet 2 jam) yang terintegrasi dengan pencari awalan IP otomatis.
+* 💾 **Telemetri Header Real-Time**: Pantau suhu modem, CPU Load, dan penggunaan RAM langsung di bar atas WebUI.
+* 🚀 **Bandwidth Limiter / QoS**: Batasi kecepatan download/upload per perangkat (IP / MAC address), blokir perangkat, kuota, dan jadwal pintar.
 * 🛡️ **Fix TTL (64 / 65 / Custom)**: Bypass kuota tethering hotspot dari berbagai operator seluler.
 * 📱 **Change IMEI**: Ganti IMEI modem secara instan untuk kebutuhan fleksibilitas paket data.
-* 🔄 **Auto Reconnect / Ping Watchdog**: Otomatis restart koneksi data seluler jika modem kehilangan akses internet.
-* 📩 **SMS Monitoring Telegram Bot**: Teruskan SMS masuk (kode OTP, info promo, peringatan kuota) langsung ke Telegram Anda.
-* 💡 **Custom LED Control**: Atur mode kedipan atau matikan lampu LED modem sesuai preferensi.
-* 🎨 **Modern Dark Theme WebUI**: Tampilan antarmuka web modern, responsif, dan nyaman di mata.
+* 📩 **SMS & Monitoring Notifikasi**: Kirim/terima SMS dan pemantauan status via WebUI.
+* 💡 **Custom LED Control**: Atur mode atau matikan lampu LED modem sesuai preferensi.
+* 🎨 **Modern Dark Theme WebUI**: Tampilan antarmuka web modern (`Dark Lime` / `Dark Orange`), responsif, dan nyaman di mata.
 * 🧹 **Built-in Uninstaller**: Kemudahan untuk kembali (*restore*) ke firmware original kapan saja jika diinginkan.
 
 ### 📥 Cara Instalasi Flasher di Termux:
