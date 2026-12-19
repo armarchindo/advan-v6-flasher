@@ -97,6 +97,7 @@ Tool mandiri serbaguna untuk kebutuhan perbaikan (*rescue*), pembukaan akses bac
 | **[5]** | **Quick Recover Firewall** | Mereset aturan `iptables` dan firewall jika koneksi internet modem terblokir akibat salah aturan limiter. |
 | **[6]** | **Manajemen Superadmin WebUI** | Mengaktifkan/menonaktifkan akun WebUI Level 1 (`superadmin`) untuk membuka menu rahasia dan bypass Lock Band secara permanen. |
 | **[7]** | **Repair Menu Lock Band** | Memperbaiki bitmask konfigurasi firmware agar menu Lock Band & Lock Cell kembali muncul pada akun `root`. |
+| **[8]** | **Rescue Uninstall IMBA Mod** | Menghapus seluruh artefak IMBA Mod secara tuntas dan memulihkan WebUI & konfigurasi modem 100% ke kondisi pabrik. |
 
 ### 📥 Cara Menjalankan Utility di Termux:
 1. Hubungkan HP ke WiFi Advan V6.
@@ -108,7 +109,7 @@ wget https://raw.githubusercontent.com/armarchindo/advan-v6-flasher/main/advanv6
 chmod +x ./advanv6_utility && ./advanv6_utility
 ```
 
-3. Pilih nomor menu yang diinginkan (1–7) sesuai kebutuhan Anda.
+3. Pilih nomor menu yang diinginkan (1–8) sesuai kebutuhan Anda.
 
 ---
 
